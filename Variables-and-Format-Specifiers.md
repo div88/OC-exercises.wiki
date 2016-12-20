@@ -1,5 +1,4 @@
-%d ??
-**variables**: 
+# **Variables**: 
 * are containers that can store different values. 
 * provide ways to store and manipulate objects in your program
 * statically typed: means explicitly tell what kind of value will be held
