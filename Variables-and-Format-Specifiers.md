@@ -11,6 +11,7 @@
 
 # **const**:
 * a variable modifier to tell the compiler that a variable is never allowed to change
+* Eg: double const pi = 3.14;
 
 # **format specifiers**: 
 * is used to print variables, are used for i/p and o/p functions in your app
