@@ -12,5 +12,9 @@
 **NSLog**: prints out the text to the console
 Eg: NSLog(@"I can write anything");
 
+**return**: the function terminates when this line is encountered
+
+**variables**: provide ways to store and manipulate objects in your program
+
 
 
