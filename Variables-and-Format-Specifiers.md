@@ -9,6 +9,9 @@
   * char: stores a single character
   * BOOL: stores a "yes" or "no"
 
+# **const**:
+* a variable modifier to tell the compiler that a variable is never allowed to change
+
 **format specifiers**: is used to print variables, are used for i/p and o/p functions in your app
 * Eg: NSLog(@"num equals %i:, num);
 * %i - int
