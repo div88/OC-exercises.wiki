@@ -34,4 +34,4 @@
 * %Lf   Long Double
 
 Online resources:
-`https://www.mobiledev.nl/nslog-format-specifiers/`
+[FormatSpecifiers](https://www.mobiledev.nl/nslog-format-specifiers/)
