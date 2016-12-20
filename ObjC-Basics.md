@@ -23,6 +23,8 @@ Eg: NSLog(@"I can write anything");
 **variables**: 
 * are containers that can store different values. 
 * provide ways to store and manipulate objects in your program
+* statically typed: means explicitly tell what kind of value will be held
+   * Eg: int num = 40;
   * int: stores a whole number
   * float: stores a floating point number
   * char: stores a single character
