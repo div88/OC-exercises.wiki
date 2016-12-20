@@ -3,7 +3,9 @@
 
 **main.m**: is the source code
 
-**main()**: function which kicks off the whole app
+**main()**: 
+* serves as root of obj-c app
+* function which kicks off the whole app
 
 **autorelease pool**: 
 * are used to manage memory
@@ -11,6 +13,8 @@
 
 **NSLog**: prints out the text to the console
 Eg: NSLog(@"I can write anything");
+
+**@**: Obj-C strings are always prefixed with an @ symbol
 
 **return**: the function terminates when this line is encountered
 
