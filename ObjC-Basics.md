@@ -20,11 +20,13 @@ Eg: NSLog(@"I can write anything");
 * %f - float
 * %c - char
 
-**variables**: provide ways to store and manipulate objects in your program
-* int: stores a whole number
-* float: stores a floating point number
-* char: stores a single character
-* BOOL: stores a "yes" or "no"
+**variables**: 
+* are containers that can store different values. 
+* provide ways to store and manipulate objects in your program
+  * int: stores a whole number
+  * float: stores a floating point number
+  * char: stores a single character
+  * BOOL: stores a "yes" or "no"
 
 **arc4random()**: which generates random numbers
 
