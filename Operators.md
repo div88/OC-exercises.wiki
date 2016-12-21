@@ -10,7 +10,20 @@
    * NSLog(@"Remainder of 6 and 2 is %d", 6%2);
 - Convenience Operators: ++, --
 
-# Conditionals:
+# Conditional Operators:
+ - == : equal to
+ - != : not equal to
+ - <= : less than or equal to
+ - >= : greater than or equal to
+ - > : greater than
+ - < : less than
+
+# Logical Operators:
+ - ! : Logical NOT
+ - && : Logical AND
+ - || : Logical OR
+ 
+
 
 
 
